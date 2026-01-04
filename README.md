@@ -75,7 +75,6 @@ Setelah server berjalan, akses:
 
 - Aplikasi secara default menggunakan **SQLite** (lihat `config/database.php` dan `.env.example`).
 - Guard auth diarahkan ke model `Admin` (lihat `config/auth.php`).
-- Pastikan file `.env` **tidak di-commit** (sudah di-ignore di `.gitignore`).
 
 ## Deployment Singkat
 
